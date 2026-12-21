@@ -8,6 +8,8 @@ Le modèle est le modèle final du notebook : un HistGradientBoosting dans son p
 Il se trompe en moyenne de 12 points (R² = 0,32) sur des artistes jamais vus.
 Le genre compte le plus ; les caractéristiques audio comptent peu.
 
+**Application en ligne : https://spotify-popularite-mlf110.streamlit.app**
+
 ![Résultat de l'application](captures/capture_2_resultat.png)
 
 ## Les fichiers
