@@ -1,0 +1,107 @@
+{
+ "duration_min": {
+  "min": 0.1431,
+  "max": 87.28825,
+  "mediane": 3.5595166666666667
+ },
+ "danceability": {
+  "min": 0.0,
+  "max": 0.985,
+  "mediane": 0.576
+ },
+ "energy": {
+  "min": 0.0,
+  "max": 1.0,
+  "mediane": 0.678
+ },
+ "loudness": {
+  "min": -49.531,
+  "max": 4.532,
+  "mediane": -7.1675
+ },
+ "speechiness": {
+  "min": 0.0,
+  "max": 0.965,
+  "mediane": 0.049
+ },
+ "acousticness": {
+  "min": 0.0,
+  "max": 0.996,
+  "mediane": 0.186
+ },
+ "instrumentalness": {
+  "min": 0.0,
+  "max": 1.0,
+  "mediane": 6e-05
+ },
+ "liveness": {
+  "min": 0.0,
+  "max": 0.997,
+  "mediane": 0.133
+ },
+ "valence": {
+  "min": 0.0,
+  "max": 0.995,
+  "mediane": 0.454
+ },
+ "tempo": {
+  "min": 0.0,
+  "max": 243.372,
+  "mediane": 122.017
+ },
+ "nb_artistes": {
+  "min": 1.0,
+  "max": 38.0,
+  "mediane": 1.0
+ },
+ "categories": {
+  "key": [
+   "0",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "mode": [
+   "0",
+   "1"
+  ],
+  "time_signature": [
+   "0",
+   "1",
+   "3",
+   "4",
+   "5"
+  ],
+  "explicit": [
+   "True",
+   "False"
+  ]
+ },
+ "colonnes": [
+  "duration_min",
+  "danceability",
+  "energy",
+  "loudness",
+  "speechiness",
+  "acousticness",
+  "instrumentalness",
+  "liveness",
+  "valence",
+  "tempo",
+  "nb_artistes",
+  "collaboration",
+  "track_genre",
+  "key",
+  "mode",
+  "time_signature",
+  "explicit"
+ ]
+}
